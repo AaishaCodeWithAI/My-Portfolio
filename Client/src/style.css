@@ -1155,3 +1155,52 @@ select:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Snowfall overlay */
+.snowfall {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Enable snowfall only in dark theme */
+html[data-theme="dark"] .snowfall {
+  display: block;
+}
+
+.snowflake {
+  position: absolute;
+  top: -20px;
+  color: #ffffff;
+  text-shadow: 0 0 6px rgba(180, 220, 255, 0.7);
+  animation-name: snowfall-animation;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  user-select: none;
+}
+
+@keyframes snowfall-animation {
+  0% {
+    transform: translateY(-20px) translateX(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(50vh) translateX(20px) rotate(180deg);
+  }
+
+  100% {
+    transform: translateY(110vh) translateX(-15px) rotate(360deg);
+  }
+}
+
+/* Respect accessibility settings */
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    display: none !important;
+  }
+}

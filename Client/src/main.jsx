@@ -12,6 +12,7 @@ import Contact from './sections/Contact';
 import Feedback from './sections/Feedback';
 import Dashboard from './sections/Dashboard';
 import Footer from './sections/Footer';
+import Snowfall from './sections/Snowfall';
 
 import './style.css';
 
@@ -56,6 +57,8 @@ function App() {
   // Public single-page portfolio
   return (
     <>
+      <Snowfall />
+
       <Navbar links={links} page={page} />
 
       <main>
@@ -72,5 +75,4 @@ function App() {
     </>
   );
 }
-
 createRoot(document.getElementById('root')).render(<App />);
