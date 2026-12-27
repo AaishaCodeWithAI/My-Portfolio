@@ -60,3 +60,7 @@ CREATE TABLE IF NOT EXISTS feedback (
 );
 
 SHOW TABLES;
+
+UPDATE admins
+SET password_hash = 'Aaisha@123'
+WHERE username = 'aaisha78';

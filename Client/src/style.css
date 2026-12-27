@@ -394,6 +394,7 @@ section > h2 {
   margin: 0 auto 20px;
 }
 
+
 /* 9. SKILLS
 ===================================================== */
 
@@ -407,23 +408,60 @@ section > h2 {
 
 .skills-section h3 {
   font-size: 20px;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
-.skills-section mark {
-  display: inline-block;
-  margin: 5px;
-  padding: 8px 15px;
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px 35px;
+}
 
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.skill-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.skill-level {
+  font-size: 12px;
   color: var(--primary);
-  background: rgba(37, 99, 235, 0.10);
-
-  border: 1px solid rgba(37, 99, 235, 0.15);
-  border-radius: 7px;
-
-  font-size: 13px;
   font-weight: 600;
 }
+
+.skill-bar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 20px;
+  transition: width 0.8s ease;
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 /* 10. PROJECTS
 ===================================================== */

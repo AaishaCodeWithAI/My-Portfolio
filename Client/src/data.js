@@ -6,11 +6,32 @@ export const me = {
   github: 'https://github.com/AaishaCodeWithAI', 
   linkedin: 'https://linkedin.com/in/aaisha-jha-4ba249378' 
 };
+
 export const skills = {
-  Language: ['Java', 'Python', 'JavaScript'],
-  Frontend: ['HTML', 'CSS', 'JavaScript', 'React'], 
-  Backend: ['Node.js', 'Express', 'SQL'], 
-  Tools: ['Git', 'VS Code', 'GitHub'] 
+  "Language": [
+  { name: "Java", level: "Intermediate", percent: 55},
+  { name: "Python", level: "Beginner", percent: 25},
+],
+
+  "Frontend Development": [
+    { name: "HTML", level: "Advanced", percent: 85 },
+    { name: "CSS", level: "Intermediate", percent: 65 },
+    { name: "JavaScript", level: "Beginner", percent: 35 },
+    { name: "React", level: "Beginner", percent: 20 },
+    { name: "Bootstrap", level: "Intermediate", percent: 50 },
+  ],
+
+  "Backend Development": [
+    { name: "Node.js", level: "Beginner", percent: 15 },
+    { name: "Express.js", level: "Beginner", percent: 10 },
+    { name: "MySQL", level: "Beginner", percent: 35 },
+  ],
+
+  "Tools & Technologies": [
+    { name: "Git", level: "Intermediate", percent: 50 },
+    { name: "GitHub", level: "Intermediate", percent: 65 },
+    { name: "VS Code", level: "Advanced", percent: 85 },
+  ],
 };
 export const projects = [
   {
@@ -39,7 +60,7 @@ export const projects = [
   },
   {
     title: "Portfolio Website",
-    text: "My personal developer portfolio.",
+    text: "git ",
     tech: "React, CSS",
     type: "Web",
     status: "Completed",

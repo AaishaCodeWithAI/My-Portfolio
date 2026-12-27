@@ -7,6 +7,7 @@ const db = mysql.createPool({
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME || 'portfolio_db',
+  allowPublicKeyRetrieval: true,
 });
 const query = async (sql, values = []) => (await db.execute(sql, values))[0];
 const app = express();
