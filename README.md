@@ -62,8 +62,11 @@ I enjoy exploring new technologies, building practical projects, and turning ide
 
 ```text
 My Portfolio/
+├──Screenshots/
 ├── Client/
 │   ├── public/
+|   |   ├── MyCV.pdf
+|   |   ├── profile.png
 │   ├── src/
 │   │   ├── sections/
 │   │   │   ├── Navbar.jsx
@@ -95,6 +98,41 @@ My Portfolio/
 ```
 
 *Note: The structure above is a guide; update it to match your actual project files.*
+
+
+## 📸 Project Preview
+
+### Home page
+![Portfolio Homepage](Screenshots/Home.png)
+
+### About Section
+![About Section](Screenshots/About1.png)
+![About Section](Screenshots/About2.png)
+
+### Education Section
+![Education Section](Screenshots/Education1.png)
+![Education Section](Screenshots/Education2.png)
+
+### Project Section
+![Project Section](Screenshots/Project1.png)
+![Project Section](Screenshots/Project2.png)
+
+### Skills Section
+![Skills Section](Screenshots/Skills1.png)
+![Skills Section](Screenshots/Skills2.png)
+
+### Contact Section
+![Contact Section](Screenshots/Contact.png)
+
+### Feedback Section
+![Feedback Section](Screenshots/Feedback.png)
+
+### Footer Section
+![Footer Section](Screenshots/Footer.png)
+
+### Dark Mode
+![Dark Mode](Screenshots/Dark-Mode.png)
+
 
 ## ⚙️ Getting Started
 
