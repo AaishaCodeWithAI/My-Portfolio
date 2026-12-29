@@ -10,7 +10,7 @@ export default function Projects() {
   const statuses = [
     'All',
     'Completed',
-    'In Progress',
+    'In-Progress',
     'Planned',
     'Idea'
   ];
