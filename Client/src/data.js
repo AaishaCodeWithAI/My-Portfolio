@@ -79,7 +79,7 @@ export const projects = [
     type: 'Networking', 
     text: 'Separate VLANs for staff and guests.', 
     tech: "Packet Tracer",
-    https: '//github.com/AaishaCodeWithAI/OfficeNetwork',
+    https: '',
     status: "Completed" 
   },
   {
@@ -87,8 +87,8 @@ export const projects = [
     text: "An idea for an AI-powered learning assistant.",
     tech: "AI, JavaScript",
     type: "AI",
-    status: "Idea",
-    github: ""
+    https: '',
+    status: "Idea"
   }
 ];
 export const education = [
