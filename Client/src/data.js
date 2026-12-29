@@ -39,7 +39,7 @@ export const projects = [
     type: 'Web', 
     text: 'A Spotify-inspired frontend built with HTML and CSS to practice and apply fundamental web development concepts. Currently recreates the main starting screen, with plans for future improvements', 
     tech: 'HTML, CSS',
-    https: '//github.com/AaishaCodeWithAI/Spotify-Inspired-Frontend',
+    https: 'https://github.com/AaishaCodeWithAI/Spotify-Inspired-Frontend',
     status: "Completed"
   },
   {
@@ -47,7 +47,7 @@ export const projects = [
     type: 'Web', 
     text: 'Website for Gurje Home Serenity — a home stay villa located in Gurje Bhanjiyang, Nuwakot, showcasing rooms, services, and activities.', 
     tech: 'HTML, CSS',
-    https: '//github.com/AaishaCodeWithAI/Gurje-Home-Serenity',
+    https: 'https://github.com/AaishaCodeWithAI/Gurje-Home-Serenity',
     status: "Completed"
   },
   { 
@@ -55,7 +55,7 @@ export const projects = [
     type: 'Web', 
     text: 'Students share, search and review notes.', 
     tech: 'React, Express',
-    https: '//github.com/AaishaCodeWithAI/StudyShare',
+    https: 'https://github.com/AaishaCodeWithAI/StudyShare',
     status: "In-Progress"
   },
   {
